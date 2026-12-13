@@ -16,8 +16,8 @@ Alongside my development work, I lecture at **Global Institute of Information Te
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/codeparl/)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/10209591/codeparl)
 [![Website](https://img.shields.io/badge/Website-Unnovate_Brains-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.unnovatebrains.com/)
+[![Google Developer Program](https://img.shields.io/badge/Google_Developer_Program-Member-4285F4?style=flat-square&logo=googledevelopers&logoColor=white)](https://developers.google.com/profile/u/me)
 ![Location](https://img.shields.io/badge/Location-Uganda-1976D2?style=flat-square)
-
 ---
 
 ## My Journey in Technology
