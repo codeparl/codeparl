@@ -1,50 +1,59 @@
 # Hassan Mugabo
 
-### Software Developer | Founder | IT Educator | Technology Mentor
+### Software Developer | Founder | Lecturer | IT Educator | Technology Mentor
 
-**I build software, teach technology, mentor emerging developers, and turn practical ideas into working digital solutions.**
+**Building digital solutions. Teaching technology. Mentoring the next generation of innovators.**
 
-I'm a software developer and technology educator based in Kampala, Uganda. My work sits at the intersection of software engineering, education, business technology, and practical STEM learning.
+I'm a software developer, technology entrepreneur and educator based in Kampala, Uganda. My professional journey combines software engineering, website development, business technology, education and practical technology mentorship.
+
+I enjoy taking ideas from concept to implementation — whether that means developing a website for an organisation, building a business management application, designing a software platform or helping a learner write their first program.
+
+I'm the founder of **[Unnovate Brains Co. Ltd.](https://www.unnovatebrains.com/)**, where I lead software and digital solution initiatives. I'm also the developer behind **[SchoolPalm](https://www.schoolpalm.ug/)**, an educational technology platform designed to support schools and educational institutions.
+
+Alongside my development work, I lecture at **Global Institute of Information Technology and Business (GIIT)** and teach IT at **Emma High School**, where I also mentor learners in programming, web development and STEM activities.
 
 [![GitHub](https://img.shields.io/badge/GitHub-codeparl-181717?style=flat-square&logo=github)](https://github.com/codeparl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/codeparl/)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/10209591/codeparl)
+[![Website](https://img.shields.io/badge/Website-Unnovate_Brains-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.unnovatebrains.com/)
 ![Location](https://img.shields.io/badge/Location-Uganda-1976D2?style=flat-square)
 
 ---
 
-## My Story
+## My Journey in Technology
 
-My journey in technology has grown through a combination of independent learning, software development, teaching, entrepreneurship, and hands-on experience.
+My journey has been shaped by independent learning, practical software development, entrepreneurship and a strong interest in sharing knowledge.
 
-I started by exploring programming and building web-based solutions. Over time, that interest developed into a commitment to creating useful software, sharing technical knowledge, and helping other people develop practical technology skills.
+I started out exploring programming and building web-based solutions. As my skills developed, I became increasingly interested in creating complete applications — from database design and backend logic to user interfaces and deployment.
 
-In 2019, I started working on **CodeParl**, a project built around sharing programming examples and helping students learn software development. It reflects one of the ideas that continues to guide my work: technology knowledge becomes more valuable when it is shared.
+I also developed an interest in sharing programming knowledge. This led to **CodeParl**, a platform and identity through which I have explored programming resources, code examples and developer learning.
 
-My work later expanded into education technology. At **Emma High School**, I began teaching coding and website development in 2022. I subsequently took on broader IT and computer studies responsibilities, while continuing to introduce learners to programming and practical technology projects.
+My professional work gradually expanded into developing websites and digital platforms for different needs. Through this experience, I have worked across website design and development, database-driven applications, business systems and institutional software.
 
-I am also the founder of **Unnovate Brains Co. Ltd.**, through which I pursue software development and digital solutions.
+I later founded **Unnovate Brains Co. Ltd.**, turning my interest in software development and digital solutions into a business initiative. Today, the company focuses on developing websites, custom software, enterprise applications, business automation and educational technology.
 
-One of my major ongoing projects is **SchoolPalm** — an educational technology platform that I am developing to support schools and institutions through connected, data-driven management systems.
+Education has remained an important part of my journey. I teach IT at Emma High School and lecture at Global Institute of Information Technology and Business. I enjoy connecting technical concepts to practical development, helping learners understand not only how technologies work but also how to use them to build useful solutions.
 
-Alongside software development and teaching, I have also served in vocational skills assessment assignments, assessing practical IT competencies through Uganda's vocational assessment system, now UVTAB.
+One of my most significant ongoing projects is **SchoolPalm** — a platform through which I am exploring multi-tenant architecture, modular software engineering and the use of technology to support educational institutions.
 
-These experiences shape the kind of technology professional I am: someone who enjoys building, explaining, mentoring, experimenting, and solving real problems.
+For me, software development and teaching are closely connected: I build solutions from practical experience, then use that experience to help others learn and grow.
 
 ---
 
 ## What I Do
 
-| Area | My Work |
+| Area | Focus |
 |---|---|
-| Software Engineering | Design and develop web applications and business systems. |
-| Backend Development | Build application logic, APIs, database structures and integrations. |
-| Frontend Development | Develop responsive interfaces and interactive applications. |
-| Educational Technology | Build systems that support schools and educational institutions. |
-| Software Architecture | Work on multi-tenant systems, modular applications and reusable components. |
-| IT Education | Teach IT, programming, computer studies and web development. |
-| Mentorship | Guide learners through coding, practical projects and technology competitions. |
-| Technical Assessment | Assess practical IT competencies in vocational assessment exercises. |
+| Software Engineering | Developing web applications, business systems and digital platforms. |
+| Website Development | Designing and developing responsive websites for businesses and organisations. |
+| Backend Development | Building application logic, APIs, databases and integrations. |
+| Frontend Engineering | Developing interactive interfaces and user-focused applications. |
+| Software Architecture | Working with multi-tenant systems, modular applications and reusable components. |
+| Educational Technology | Developing digital platforms for schools and educational institutions. |
+| Business Automation | Building software that supports business operations and workflows. |
+| Lecturing & IT Education | Teaching computing, programming and software development. |
+| Mentorship | Guiding learners through practical coding, projects and technology competitions. |
+| Technical Assessment | Evaluating practical IT competencies in vocational assessment exercises. |
 
 ---
 
@@ -52,62 +61,60 @@ These experiences shape the kind of technology professional I am: someone who en
 
 ### Founder & Software Developer — Unnovate Brains Co. Ltd.
 
-I lead and contribute to software development and digital solution initiatives through Unnovate Brains Co. Ltd.
+[www.unnovatebrains.com](https://www.unnovatebrains.com/)
 
-My work focuses on understanding practical problems and developing software solutions that can support businesses, institutions and users.
+I founded Unnovate Brains Co. Ltd. to develop and provide practical digital solutions for businesses, educational institutions and organisations.
 
-Areas of work include:
+Through the company, I work on software development initiatives that address different operational and institutional needs.
 
-- Custom software and web application development.
-- Business management and operational systems.
-- Database design and application development.
-- Digital solutions for organisations.
-- Software architecture and application integrations.
+Our areas of work include:
 
-### Software Developer — SchoolPalm
+- Custom website design and development.
+- Business websites, company profiles and online platforms.
+- Custom web applications and enterprise software.
+- Business management systems and automation.
+- Educational technology and e-learning solutions.
+- IT consulting and technology support.
+- Digital marketing solutions.
+- Computer training and professional IT training.
 
-**An ongoing educational technology project**
+I am particularly interested in developing solutions that are responsive, secure, maintainable and useful to the people who depend on them.
 
-SchoolPalm is one of my most significant software engineering projects.
+**Website:** [Unnovate Brains](https://www.unnovatebrains.com/)
 
-I am building SchoolPalm as an **Educational Operating System for a Connected, Inclusive and Data-Driven African Education Ecosystem**.
+### Lecturer — Global Institute of Information Technology and Business (GIIT)
 
-The goal is to provide a flexible technology foundation for educational institutions across different academic levels, rather than simply building another e-learning platform.
+At GIIT, I contribute to IT education through lecturing and technical instruction.
 
-My development work includes:
+My approach to teaching focuses on helping learners understand computing concepts and develop practical skills that they can apply beyond the classroom.
 
-- Multi-tenant application architecture.
-- School and institutional management.
-- Modular application and package architecture.
-- Academic and administrative workflows.
-- Role-based access control and permissions.
-- Laravel backend development.
-- Vue.js and Quasar frontend development.
-- Integration of reusable software components.
+I value practical demonstrations, programming exercises, guided projects and problem-solving as part of the learning process.
 
-**Technology:** PHP, Laravel, Vue.js, Inertia.js, TypeScript, Quasar, Tailwind CSS and MySQL.
+My interests in technical instruction include:
 
-### IT Teacher, Instructor & Technology Mentor — Emma High School
+- Computer studies and information technology.
+- Programming and software development.
+- Web technologies and frontend development.
+- Database concepts and application development.
+- Practical computing and digital skills.
 
-Since 2022, I have been involved in teaching IT and introducing learners to programming, website development and practical technology.
+### IT Teacher & Technology Mentor — Emma High School
 
-My responsibilities and activities include:
+Since 2022, I have been involved in introducing learners to programming, website development, digital skills and practical STEM activities.
 
-- Teaching computer studies and general IT.
-- Introducing learners to programming concepts.
+My work includes:
+
+- Teaching IT and computer studies.
+- Introducing learners to programming.
 - Teaching Python, JavaScript, HTML and CSS.
-- Guiding learners through web development projects.
-- Organising and supporting coding and STEM activities.
-- Mentoring learners in practical technology projects.
+- Guiding learners through website development.
+- Supporting coding and holiday technology activities.
+- Mentoring learners in individual and team projects.
 - Preparing learners for technology competitions.
 
-A meaningful part of this work is helping learners move beyond theoretical knowledge and gain experience by building things themselves.
+**ISCC 2026:** I trained and mentored a team of ten Emma High School learners who participated in the competition organised by ISBAT University. The team earned two second-place awards in **Frontend Development** and **JavaScript**.
 
-**ISCC 2026:** I trained and mentored a team of ten Emma High School learners who participated in the competition organised by ISBAT University. The team received two second-place awards in **Frontend Development** and **JavaScript**.
-
-### IT Teacher / Instructor — Global Institute of IT and Business (GIIT)
-
-I also contribute to IT education and technical instruction through GIIT, sharing practical knowledge and supporting learners as they develop their computing and digital skills.
+I see this as an important part of my work as an educator: helping learners move from understanding concepts to demonstrating their abilities through practical projects.
 
 ### IT Assessor & On-Spot Examiner — UVTAB
 
@@ -115,83 +122,115 @@ I also contribute to IT education and technical instruction through GIIT, sharin
 
 I have participated in vocational IT assessment exercises under the Uganda Vocational and Technical Assessment Board (UVTAB).
 
-My assessment work has included evaluating candidates' practical competencies and marking in areas such as:
+My assessment assignments have included evaluating candidates' practical competencies in:
 
 - Visual Basic Programming.
 - Computer Networking.
 - Computer Repair and Maintenance.
 
-This experience gives me another perspective on technical education: the importance of evaluating what learners can actually do, not only what they know.
+This experience has strengthened my appreciation for competency-based assessment and the importance of evaluating practical skills alongside theoretical knowledge.
 
 ---
 
-## Projects & Things I've Built
+## Software Projects & Development Work
 
-### 01. SchoolPalm
+I have worked on different types of websites and software applications, ranging from online business presence to database-driven platforms and institutional systems.
 
-**Educational technology | School management | Multi-tenancy**
+My development experience includes understanding requirements, structuring applications, designing interfaces, implementing functionality, connecting databases, testing and preparing systems for deployment.
 
-SchoolPalm is my flagship software project.
+### 01. SchoolPalm — Educational Operating System
 
-It is being developed to provide educational institutions with a connected platform for managing their operations, academic processes and institutional information.
+**Educational Technology | Enterprise Software | Multi-tenancy**
+
+[Visit SchoolPalm](https://www.schoolpalm.ug/)
+
+SchoolPalm is my flagship software engineering project.
+
+I am building it as an **Educational Operating System for a Connected, Inclusive and Data-Driven African Education Ecosystem**.
+
+The vision is to provide a flexible technology foundation for educational institutions across different academic levels, bringing academic, administrative, financial and communication processes into a connected environment.
 
 Key development areas:
 
-- Multi-school and multi-tenant architecture.
-- Institutional and school management.
-- Academic management workflows.
-- Modular features and extensible application architecture.
-- Identity, access control and permissions.
-- Connected services for educational institutions.
+- Multi-tenant institutional architecture.
+- Multi-school and multi-campus support.
+- Academic and administrative workflows.
+- Modular application and package architecture.
+- Identity management and role-based access control.
+- Reusable software components and integrations.
+- Web-based institutional services.
 
-**Stack:** Laravel, PHP, Vue.js, Inertia.js, TypeScript, Quasar, Tailwind CSS and MySQL.
+**Technology:** PHP, Laravel, Vue.js, Inertia.js, TypeScript, Quasar, Tailwind CSS and MySQL.
 
-### 02. CodeParl
+### 02. Business Websites & Web Platforms
 
-**Programming resources | Developer learning**
+**Website Development | Web Design | Content Management**
 
-CodeParl began as a project for sharing programming examples and supporting students learning software development.
+Through my development work and Unnovate Brains, I have worked on websites and web-based solutions for different organisational and business needs.
 
-It represents my interest in making programming knowledge accessible and encouraging people to learn by studying and writing code.
+This work includes:
 
-### 03. CodeParl Bootstrap Markdown Editor
+- Corporate and company websites.
+- Business and service websites.
+- Institutional websites.
+- Portfolio and profile websites.
+- Landing pages and informational websites.
+- Content-managed websites.
+- Custom websites with application-specific functionality.
 
-**Frontend development | JavaScript | jQuery**
+I approach website development as more than arranging pages and visual elements. I consider the purpose of the website, its audience, content structure, responsiveness, usability and the functionality required by the organisation.
 
-A Markdown editor project based on jQuery, designed to provide a writing and preview experience for web applications.
+**Explore:** [Unnovate Brains](https://www.unnovatebrains.com/)
 
-The project explored features such as Markdown preview, mentions and interactive editing.
+### 03. POS & Inventory Management Applications
 
-### 04. POS & Inventory Management Applications
+**Business Applications | Retail Technology**
 
-**Business software | Retail operations**
+I develop point-of-sale and inventory management solutions that help retail businesses manage sales, products and stock operations.
 
-I develop point-of-sale and stock management applications to support retail business operations.
+Development areas include:
 
-Features and development areas include:
-
-- Sales and stock management.
+- Point-of-sale workflows.
+- Product and stock management.
 - Barcode and QR code scanning.
 - Product barcode generation.
 - Receipt generation and printing.
-- Digital receipts.
-- Stock monitoring.
-- Sales summaries and reporting.
+- Digital receipt delivery.
+- Stock monitoring and reporting.
+- Sales summaries and dashboards.
 - Mobile application interfaces.
 
-**Stack:** Vue.js, Quasar, TypeScript and Firebase.
+**Technology:** Vue.js, Quasar, TypeScript and Firebase.
 
-### 05. Other Software Development Work
+### 04. CodeParl
 
-I also work on web applications, database-driven systems, reusable components, integrations and tools that address specific operational requirements.
+**Programming Resources | Developer Learning**
 
-My interest is not limited to a particular type of application. I enjoy understanding how a problem works and choosing an appropriate technical approach to solve it.
+CodeParl reflects my interest in programming education and knowledge sharing.
+
+It began as a way to explore and share programming examples and development resources, especially for people learning software development.
+
+It remains part of my professional identity as a developer who values learning, experimentation and sharing technical knowledge.
+
+### 05. CodeParl Bootstrap Markdown Editor
+
+**JavaScript | jQuery | Frontend Development**
+
+A Markdown editor project exploring browser-based content editing and preview functionality.
+
+It reflects my interest in building reusable frontend tools and interactive web components.
+
+### 06. Other Custom Software & Digital Solutions
+
+Beyond these highlighted projects, I work on websites, database-driven applications, custom business software, integrations and digital tools.
+
+I enjoy working on different problem domains because each project presents an opportunity to understand a real need and translate it into a practical technical solution.
 
 ---
 
-## Technical Skills
+## Technical Skills & Technologies
 
-I work across frontend development, backend engineering, databases, application architecture and development environments.
+My technical experience spans frontend and backend development, website engineering, database-driven systems, application architecture and software deployment.
 
 ### Programming Languages
 
@@ -232,35 +271,51 @@ I work across frontend development, backend engineering, databases, application 
 
 ---
 
-## Teaching, Lecturing & Mentorship
+## Lecturing, Teaching & Technology Mentorship
 
-I believe that technology education should go beyond explaining concepts. Learners should have opportunities to experiment, write code, solve problems, build projects and learn from mistakes.
+I believe that teaching technology should involve more than explaining definitions and demonstrating software. Learners need opportunities to experiment, write code, solve problems, build applications and learn from practical experience.
 
-My teaching and mentorship interests include:
+As a lecturer, IT teacher and mentor, I am interested in helping learners develop both technical understanding and the confidence to apply what they learn.
 
+### Areas I Teach & Mentor
+
+- Computer studies and information technology.
 - Programming fundamentals and problem-solving.
 - Python programming.
-- JavaScript and frontend development.
-- HTML, CSS and web development.
+- JavaScript programming.
+- HTML, CSS and frontend development.
+- Website design and development.
 - Scratch and creative computing.
 - Robotics and practical STEM activities.
-- Computer studies and general IT.
-- Guiding learners through individual and team projects.
+- Database concepts and software development.
 
-I particularly enjoy helping beginners understand difficult technical concepts and gradually become confident enough to build their own applications.
+### Mentorship & Practical Learning
 
-I also believe in connecting classroom learning to practical experiences, including coding challenges, projects, science activities and technology competitions.
+I enjoy guiding learners through the process of turning ideas into working projects.
+
+This includes helping them:
+
+- Understand programming concepts.
+- Plan and structure small applications.
+- Write and debug code.
+- Develop websites and interactive projects.
+- Work collaboratively on technology projects.
+- Prepare for coding competitions.
+- Build confidence through practical demonstrations.
+
+My experience mentoring the Emma High School team at ISCC 2026 is one example of how I connect classroom instruction with practical technology challenges.
 
 ---
 
 ## Developer Community & Knowledge Sharing
 
-I value learning from other developers and sharing what I discover along the way.
+I value continuous learning and participation in the wider developer community.
 
-- **GitHub:** Building and maintaining software projects, experimenting with technologies and sharing development work.
-- **Stack Overflow:** Participating in technical discussions and contributing answers around programming and software development.
-- **CodeParl:** Supporting programming learning through code examples and developer resources.
-- **Teaching & Mentorship:** Sharing practical software development knowledge with students and emerging developers.
+- **GitHub:** Sharing code, developing software projects and exploring open-source technologies.
+- **Stack Overflow:** Learning from technical discussions and participating in programming knowledge sharing.
+- **CodeParl:** Exploring programming resources and making technical knowledge accessible.
+- **Lecturing:** Teaching computing and software development to learners.
+- **Mentorship:** Supporting emerging developers through practical projects and guided learning.
 
 [Visit my Stack Overflow profile](https://stackoverflow.com/users/10209591/codeparl)
 
@@ -278,14 +333,18 @@ I value learning from other developers and sharing what I discover along the way
 
 ## Let's Connect
 
-I welcome conversations and collaborations around software engineering, educational technology, business applications, programming education, STEM and open-source development.
+I'm interested in connecting with developers, educators, technology professionals, businesses and organisations working on meaningful digital solutions.
+
+Whether it's software development, website projects, educational technology, technical training, mentorship or collaboration, I welcome opportunities to exchange ideas and build useful things.
 
 - **GitHub:** [github.com/codeparl](https://github.com/codeparl)
 - **LinkedIn:** [linkedin.com/in/codeparl](https://www.linkedin.com/in/codeparl/)
 - **Stack Overflow:** [stackoverflow.com/users/10209591/codeparl](https://stackoverflow.com/users/10209591/codeparl)
+- **Unnovate Brains:** [www.unnovatebrains.com](https://www.unnovatebrains.com/)
+- **SchoolPalm:** [www.schoolpalm.ug](https://www.schoolpalm.ug/)
 
 ---
 
 ### Learn. Build. Teach. Mentor. Innovate.
 
-*Building practical technology. Sharing knowledge. Helping others grow.*
+*Building technology that solves practical problems. Sharing knowledge that helps others grow.*
