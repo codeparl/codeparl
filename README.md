@@ -1,4 +1,4 @@
-# Hassan Mugabo
+#  Mugabo Hassan
 
 ### Software Developer | Founder | Lecturer | IT Educator | Technology Mentor
 
